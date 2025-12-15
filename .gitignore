@@ -1,0 +1,66 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.swo
+*~
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# Backend - Maven
+backend/target/
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+backend/*.iml
+
+# Frontend - Node
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/coverage/
+frontend/*.log
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Docker
+.dockerignore
+
+# Archivos temporales
+*.tmp
+*.bak
+*.cache
+
+# Archivos de base de datos local
+*.db
+*.sqlite
+
+# Archivos de entorno (si los tienes)
+.env
+.env.local
+.env.*.local
+
+# Archivos de build
+build/
+dist/
+out/
+
+# Archivos de tests
+*.test.js.snap
+coverage/
+
+# Scripts personales (opcional)
+fix-and-rebuild.sh
+LIMPIEZA_COMPLETA.sh
+PLAN_B.sh
+

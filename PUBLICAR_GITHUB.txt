@@ -1,0 +1,166 @@
+═══════════════════════════════════════════════════════════════
+  GUÍA RÁPIDA - PUBLICAR EN GITHUB
+═══════════════════════════════════════════════════════════════
+
+📦 PASO 1: Inicializar Git
+═══════════════════════════════════════════════════════════════
+
+cd "sumativa_3_semana 8"
+git init
+git config user.name "Tu Nombre"
+git config user.email "tu@email.com"
+
+═══════════════════════════════════════════════════════════════
+📝 PASO 2: Primer Commit
+═══════════════════════════════════════════════════════════════
+
+git add .
+git commit -m "feat: Sistema completo de arriendo de maquinaria agrícola
+
+- Backend Spring Boot con JWT
+- Frontend Angular 17
+- Tests >90% cobertura
+- Docker configurado
+- Documentación completa"
+
+═══════════════════════════════════════════════════════════════
+🌐 PASO 3: Crear Repositorio en GitHub
+═══════════════════════════════════════════════════════════════
+
+1. Ir a: https://github.com/new
+
+2. Configuración:
+   Nombre: sistema-arriendo-maquinaria
+   Descripción: Sistema de arriendo de maquinaria agrícola
+   Visibilidad: ✅ Público
+   ⚠️ NO marcar "Initialize with README"
+
+3. Click en "Create repository"
+
+═══════════════════════════════════════════════════════════════
+🔗 PASO 4: Conectar y Subir
+═══════════════════════════════════════════════════════════════
+
+# Reemplaza TU_USUARIO con tu usuario de GitHub
+git remote add origin https://github.com/TU_USUARIO/sistema-arriendo-maquinaria.git
+git branch -M main
+git push -u origin main
+
+═══════════════════════════════════════════════════════════════
+🏷️ PASO 5: Crear Release (Opcional)
+═══════════════════════════════════════════════════════════════
+
+git tag -a v1.0.0 -m "Versión 1.0.0 - Primera versión estable"
+git push origin v1.0.0
+
+Luego en GitHub:
+→ Releases → Create a new release → Seleccionar v1.0.0
+
+═══════════════════════════════════════════════════════════════
+✅ ARCHIVOS YA PREPARADOS
+═══════════════════════════════════════════════════════════════
+
+✓ README.md completo
+✓ LICENSE (MIT)
+✓ .gitignore configurado
+✓ .gitattributes
+✓ CONTRIBUTING.md
+✓ CHANGELOG.md
+✓ GitHub issue templates
+✓ Pull request template
+
+═══════════════════════════════════════════════════════════════
+📋 CHECKLIST FINAL
+═══════════════════════════════════════════════════════════════
+
+Antes de hacer público:
+
+[ ] Eliminar contraseñas hardcodeadas
+[ ] Verificar que .gitignore excluye archivos sensibles
+[ ] Probar que el build funciona desde cero
+[ ] Revisar README.md
+[ ] Actualizar información de contacto
+
+═══════════════════════════════════════════════════════════════
+🔒 SEGURIDAD
+═══════════════════════════════════════════════════════════════
+
+✓ Contraseñas de prueba (no son secretos)
+✓ JWT secret en application.properties (cambiar en producción)
+✓ No hay credenciales reales expuestas
+
+═══════════════════════════════════════════════════════════════
+📖 DOCUMENTACIÓN INCLUIDA
+═══════════════════════════════════════════════════════════════
+
+📄 README.md - Guía principal
+📄 QUICK_START.md - Inicio rápido
+📄 docs/arquitectura.md - Arquitectura detallada
+📄 docs/informe_cobertura.md - Cobertura de tests
+📄 docs/guion_video.md - Guion para video
+📄 COMANDOS_GIT.md - Guía completa de Git
+
+═══════════════════════════════════════════════════════════════
+🎯 DESCRIPCIÓN SUGERIDA PARA GITHUB
+═══════════════════════════════════════════════════════════════
+
+Sistema de Arriendo de Maquinaria Agrícola
+
+Aplicación web full-stack desarrollada con Spring Boot y Angular
+para la gestión de arriendo de maquinaria agrícola.
+
+🚀 Características:
+✅ Autenticación JWT con Spring Security
+✅ CRUD completo de maquinarias
+✅ Sistema de reservas con validación
+✅ Tests unitarios >90% cobertura
+✅ Docker y Docker Compose
+✅ Documentación completa
+
+🛠️ Stack:
+• Backend: Java 17, Spring Boot, Spring Security, MySQL
+• Frontend: Angular 17, TypeScript, RxJS
+• Testing: JUnit, Mockito, Jasmine, Karma
+• DevOps: Docker, Docker Compose, Nginx
+
+═══════════════════════════════════════════════════════════════
+🏷️ TOPICS SUGERIDOS
+═══════════════════════════════════════════════════════════════
+
+spring-boot
+angular
+jwt
+mysql
+docker
+docker-compose
+testing
+java
+typescript
+spring-security
+rest-api
+
+═══════════════════════════════════════════════════════════════
+🌟 DESPUÉS DE PUBLICAR
+═══════════════════════════════════════════════════════════════
+
+1. Agregar topics al repositorio
+2. Agregar descripción
+3. Agregar URL de demo (si tienes)
+4. Activar GitHub Pages para docs/
+5. Configurar GitHub Actions (opcional)
+
+═══════════════════════════════════════════════════════════════
+📧 COMPARTIR
+═══════════════════════════════════════════════════════════════
+
+Mi proyecto está público:
+https://github.com/TU_USUARIO/sistema-arriendo-maquinaria
+
+⭐ Dale una estrella si te gusta!
+
+═══════════════════════════════════════════════════════════════
+
+Para más detalles, ver: COMANDOS_GIT.md
+
+═══════════════════════════════════════════════════════════════
+
